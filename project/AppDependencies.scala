@@ -7,7 +7,7 @@ object AppDependencies {
 
   private val commonDomainVersion    = "1.4.0"
   private val apiDomainVersion       = "1.8.0"
-  private val appDomainVersion       = "1.6.0"
+  private val appDomainVersion       = "1.8.0"
   private val tpdDomainVersion       = "1.5.0"
 
   lazy val dependencies = Seq(
